@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 336d93dcf48b8834fa33df8b58996dc4, type: 3}
+  m_Name: SoftDrinks
+  m_EditorClassIdentifier: 
+  itemName: SoftDrinks
+  price: 20
+  icon: {fileID: 7633381233689084610, guid: 21fa56268aed6cd44a81e2743150abda, type: 3}
